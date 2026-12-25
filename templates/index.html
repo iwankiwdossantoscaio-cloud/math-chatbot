@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matheo Calcu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>Matheo Calcu <button id="limpar" type="button">Limpar</button></header>
+    <main id="mensagens">
+        <div class="msg bot">Olá! Mande uma equação, como 2x + 5 = 15.</div>
+        {% for autor, texto in historico %}
+            <div class="msg {{ autor }}">{{ texto }}</div>
+        {% endfor %}
+    </main>
+    <form id="formulario">
+        <input id="entrada" autocomplete="off" maxlength="200" placeholder="Digite sua dúvida...">
+        <span id="contador">200</span>
+        <button aria-label="Enviar">➤</button>
+    </form>
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+   
+</body>
+</html>

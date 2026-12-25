@@ -1,0 +1,13 @@
+body { font-family: sans-serif; max-width: 420px; margin: 0 auto; height: 100vh;
+  display: flex; flex-direction: column; background: white; box-shadow: 0 0 12px #0003; }
+header { padding: 16px; font-size: 18px; font-weight: bold; background: #0a6ebd; color: white; }
+main { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+.msg { padding: 12px 14px; border-radius: 8px; white-space: pre-line; max-width: 75%; }
+.bot { position: relative; margin-left: 44px; align-self: flex-start; border: 1px solid #ddd; }
+.bot::before { content: "🤖"; position: absolute; left: -44px; bottom: 0; font-size: 28px; }
+.user { align-self: flex-end; background: #0a6ebd; color: white; }
+form { display: flex; align-items: center; gap: 8px; padding: 12px; border-top: 1px solid #ddd; }
+input { flex: 1; border: 0; outline: 0; font-size: 15px; }
+#contador { color: #777; font-size: 13px; }
+button { border: 0; background: none; color: #0a6ebd; font-size: 24px; cursor: pointer; }
+#limpar { float: right; color: white; font-size: 14px; }
